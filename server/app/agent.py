@@ -7,7 +7,7 @@ from langgraph.prebuilt import ToolNode
 import operator
 
 from app.config import OPENAI_API_KEY, OPENAI_API_BASE, MODEL_NAME, TEMPERATURE, MAX_ITERATIONS
-from app.tools import default_registry
+from app.tools.registry import default_registry
 from app.ui import RichUI
 
 
